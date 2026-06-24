@@ -44,15 +44,15 @@ A simple educational math game built using C# and Windows Forms.
 ## Screenshots
 
 ### Game Settings
-![Game Settings](Screenshots/mGameStart.png)
+![Game Settings](Screenshots/mGameStart.PNG)
 
 ### Playing
-![Playing](Screenshots/mGame1.png)
-![Playing](Screenshots/mGame2.png)
+![Playing](Screenshots/mGame1.PNG)
+![Playing](Screenshots/mGame2.PNG)
 
 ### Results
-![Playing](Screenshots/mGame3.png)
-![Playing](Screenshots/mGame4.png)
+![Playing](Screenshots/mGame3.PNG)
+![Playing](Screenshots/mGame4.PNG)
 
 
 ## Future Improvements
