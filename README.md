@@ -41,7 +41,19 @@ A simple educational math game built using C# and Windows Forms.
 
 ## Screenshots
 
-Add screenshots of your application here.
+## Screenshots
+
+### Game Settings
+![Game Settings](Screenshots/mGameStart.png)
+
+### Playing
+![Playing](Screenshots/mGame1.png)
+![Playing](Screenshots/mGame2.png)
+
+### Results
+![Playing](Screenshots/mGame3.png)
+![Playing](Screenshots/mGame4.png)
+
 
 ## Future Improvements
 
